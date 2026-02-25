@@ -9,6 +9,8 @@ rating: 4.8
 
 Siap-Siap Jalan-Jalan? Ini Dia Rincian Tarif Tol Solo-Bandung yang Perlu Kamu Tahu! | Halo, Sobat Petualang! Siapa di sini yang lagi excited pengin jalan-jalan dari Solo ke Bandung? Atau mungkin sebaliknya? 
 
+![Tarif Tol Solo-Bandung](https://img.antaranews.com/cache/1200x800/2024/05/08/IMG-20240508-WA0052.jpg.webp)
+
 Dua kota ini memang selalu punya daya tarik sendiri. Solo dengan budaya Jawanya yang kental dan kuliner legendarisnya, Bandung dengan aroma kopi dan udaranya yang sejuk. Kombinasi yang pas banget buat liburan, kan?
 
 Nah, kalau kamu berencana naik mobil pribadi, pasti penasaran dong berapa sih budget yang harus disiapkan buat bayar tol? Jangan sampai saldo e-toll-nya kurang di tengah jalan, repot nanti! Yuk, kita bahas detail [tarif tol Solo-Bandung](/2026-02-25-tarif-tol-solo-bandung.md) dengan bahasa yang santai tapi tetap lengkap!
